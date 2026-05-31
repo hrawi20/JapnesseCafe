@@ -1,0 +1,17 @@
+C:\Users\Haitham\Documents\Personal\Projects\Japnesse\bin\JapnesseCafe.dll.config
+C:\Users\Haitham\Documents\Personal\Projects\Japnesse\bin\JapnesseCafe.dll
+C:\Users\Haitham\Documents\Personal\Projects\Japnesse\bin\JapnesseCafe.pdb
+C:\Users\Haitham\Documents\Personal\Projects\Japnesse\bin\EntityFramework.SqlServer.dll
+C:\Users\Haitham\Documents\Personal\Projects\Japnesse\bin\EntityFramework.dll
+C:\Users\Haitham\Documents\Personal\Projects\Japnesse\bin\System.Web.Mvc.dll
+C:\Users\Haitham\Documents\Personal\Projects\Japnesse\bin\System.Web.Razor.dll
+C:\Users\Haitham\Documents\Personal\Projects\Japnesse\bin\System.Web.Helpers.dll
+C:\Users\Haitham\Documents\Personal\Projects\Japnesse\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Haitham\Documents\Personal\Projects\Japnesse\bin\System.Web.WebPages.Razor.dll
+C:\Users\Haitham\Documents\Personal\Projects\Japnesse\bin\System.Web.WebPages.dll
+C:\Users\Haitham\Documents\Personal\Projects\Japnesse\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Haitham\Documents\Personal\Projects\Japnesse\obj\Debug\JapnesseCafe.csproj.AssemblyReference.cache
+C:\Users\Haitham\Documents\Personal\Projects\Japnesse\obj\Debug\JapnesseCafe.csproj.CoreCompileInputs.cache
+C:\Users\Haitham\Documents\Personal\Projects\Japnesse\obj\Debug\Japnesse.AEB52390.Up2Date
+C:\Users\Haitham\Documents\Personal\Projects\Japnesse\obj\Debug\JapnesseCafe.dll
+C:\Users\Haitham\Documents\Personal\Projects\Japnesse\obj\Debug\JapnesseCafe.pdb
